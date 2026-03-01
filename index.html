@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>am I good?</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=UnifrakturMaguntia&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bg-vignette"></div>
+    <div class="candlelight"></div>
+
+    <main class="container">
+        <h1 class="title">Am I Good?</h1>
+        <p class="subtitle">render your verdict</p>
+
+        <div class="rating-section" role="radiogroup" aria-labelledby="rating-label">
+            <h2 id="rating-label" class="sr-only">Today's Rating</h2>
+            <div class="rating-labels" aria-hidden="true">
+                <span>Super Grounded</span>
+                <span>Probation</span>
+                <span>Bean+</span>
+            </div>
+            <div class="rating-scale">
+                <button class="rating-btn" data-value="1" aria-label="1 - Super Grounded">1</button>
+                <button class="rating-btn" data-value="2" aria-label="2 - Double Probation">2</button>
+                <button class="rating-btn" data-value="3" aria-label="3 - Probation">3</button>
+                <button class="rating-btn" data-value="4" aria-label="4 - Bean">4</button>
+                <button class="rating-btn" data-value="5" aria-label="5 - Bean+">5</button>
+            </div>
+            <div class="rating-text" id="current-rating-text" aria-live="polite">Please select your verdict</div>
+        </div>
+
+        <div class="notes-section">
+            <label for="notes">Chronicle Notes</label>
+            <textarea id="notes" placeholder="Enter your notes..."></textarea>
+        </div>
+
+        <button id="submit-btn" class="seal-btn">seal your verdict</button>
+
+        <div class="history-section">
+            <div class="history-header-nav">
+                <a href="analytics.html" class="analytics-link">View Chronicles (Analytics)</a>
+            </div>
+            <ul id="history-list"></ul>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
